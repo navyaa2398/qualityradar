@@ -1,0 +1,39 @@
+metrics:
+  sla_threshold: 0.85
+  critical_threshold: 0.70
+  positive_label: "correct"
+  min_tasks_for_profile: 10
+
+spc:
+  method: "cusum"           # cusum | ewma
+  cusum:
+    k: 0.5
+    h: 5.0
+  ewma:
+    lambda_: 0.2
+    L: 3.0
+  warmup_batches: 10
+
+sampling:
+  strategy: "stratified"    # stratified | risk_based | systematic | random
+  sample_rate: 0.10
+  min_per_stratum: 5
+
+alerting:
+  channels: ["log"]         # log | slack | email
+  slack_webhook_url: ""
+  email:
+    smtp_host: ""
+    smtp_port: 465
+    from_addr: ""
+    to_addrs: []
+
+dashboard:
+  host: "0.0.0.0"
+  port: 8050
+  refresh_interval_ms: 15000
+
+pipeline:
+  spark:
+    app_name: "QualityRadarPipeline"
+    shuffle_partitions: 200

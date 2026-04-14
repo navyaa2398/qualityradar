@@ -1,0 +1,7 @@
+numpy>=1.24.0
+dash>=2.14.0
+dash-bootstrap-components>=1.5.0
+plotly>=5.18.0
+pyspark>=3.4.0
+pytest>=8.0
+pytest-cov

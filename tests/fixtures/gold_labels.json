@@ -1,0 +1,17 @@
+[
+  {"task_id": "t001", "label": "correct",   "category": "ml"},
+  {"task_id": "t002", "label": "incorrect", "category": "ml"},
+  {"task_id": "t003", "label": "correct",   "category": "nlp"},
+  {"task_id": "t004", "label": "correct",   "category": "nlp"},
+  {"task_id": "t005", "label": "incorrect", "category": "vision"},
+  {"task_id": "t006", "label": "correct",   "category": "vision"},
+  {"task_id": "t007", "label": "correct",   "category": "reasoning"},
+  {"task_id": "t008", "label": "incorrect", "category": "reasoning"},
+  {"task_id": "t009", "label": "correct",   "category": "ml"},
+  {"task_id": "t010", "label": "correct",   "category": "ml"},
+  {"task_id": "t011", "label": "correct",   "category": "nlp"},
+  {"task_id": "t012", "label": "incorrect", "category": "nlp"},
+  {"task_id": "t013", "label": "correct",   "category": "vision"},
+  {"task_id": "t014", "label": "correct",   "category": "reasoning"},
+  {"task_id": "t015", "label": "correct",   "category": "ml"}
+]
